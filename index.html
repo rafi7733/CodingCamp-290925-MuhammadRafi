@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Todo List</h1>
+
+    <!-- Form input tugas -->
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="Add a to-do..." required>
+      <input type="date" id="todo-date" required>
+      <button type="submit">+</button>
+    </form>
+
+    <!-- Tombol filter & delete all -->
+    <div class="controls">
+      <input type="text" id="filter" placeholder="Filter tasks...">
+      <button id="clear-all">Clear All</button>
+    </div>
+
+    <!-- List tugas -->
+    <ul id="todo-list"></ul>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+
